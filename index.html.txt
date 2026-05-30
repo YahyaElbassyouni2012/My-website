@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projet de recherche - Le Canada</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    color:#222;
+    scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+    background:#d62828;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    background:white;
+    text-align:center;
+    padding:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a{
+    margin:10px;
+    text-decoration:none;
+    color:#d62828;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+section{
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#d62828;
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+/* GRID FOR IMAGES */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+/* FOOTER */
+footer{
+    background:#d62828;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🇨🇦 Projet de recherche : Le Canada</h1>
+</header>
+
+<nav>
+    <a href="#nom">Nom</a>
+    <a href="#drapeau">Drapeau</a>
+    <a href="#armoiries">Armoiries</a>
+    <a href="#geo">Géographie</a>
+    <a href="#villes">Villes</a>
+    <a href="#tourisme">Tourisme</a>
+    <a href="#nourriture">Nourriture</a>
+    <a href="#climat">Climat</a>
+</nav>
+
+<!-- 1 -->
+<section id="nom">
+<h2>1. Le nom du pays et sa signification</h2>
+<p>Le nom Canada vient du mot autochtone <b>“kanata”</b> qui signifie “village” ou “peuple”.</p>
+<p>C’est un grand pays en Amérique du Nord.</p>
+</section>
+
+<!-- 2 -->
+<section id="drapeau">
+<h2>2. Le drapeau</h2>
+<p>Le drapeau du Canada est rouge et blanc avec une feuille d’érable.</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Canada.png" alt="Drapeau du Canada">
+
+<ul>
+<li>Rouge = force et courage</li>
+<li>Blanc = paix et neige</li>
+<li>Feuille d’érable = symbole national</li>
+</ul>
+</section>
+
+<!-- 3 -->
+<section id="armoiries">
+<h2>3. Les armoiries du Canada</h2>
+<p>Les armoiries représentent l’histoire et la monarchie du Canada.</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Coat_of_arms_of_Canada.svg" alt="Armoiries du Canada">
+</section>
+
+<!-- 4 -->
+<section id="geo">
+<h2>4. Emplacement géographique</h2>
+<p>Le Canada est situé en Amérique du Nord.</p>
+
+<div class="grid">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Canada_in_North_America.svg" alt="Carte du Canada">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Canada_satellite.jpg" alt="Canada satellite">
+</div>
+
+<ul>
+<li>États-Unis au sud</li>
+<li>Océan Atlantique à l’est</li>
+<li>Océan Pacifique à l’ouest</li>
+</ul>
+</section>
+
+<!-- 5 -->
+<section id="villes">
+<h2>5. Les grandes villes</h2>
+<ul>
+<li>Toronto</li>
+<li>Montréal</li>
+<li>Vancouver</li>
+<li>Ottawa (capitale)</li>
+</ul>
+
+<div class="grid">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Toronto_skyline.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Montreal_skyline.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Vancouver_skyline.jpg">
+</div>
+</section>
+
+<!-- 6 -->
+<section id="tourisme">
+<h2>6. Les attractions touristiques</h2>
+<ul>
+<li>Chutes du Niagara</li>
+<li>CN Tower (Toronto)</li>
+<li>Banff National Park</li>
+</ul>
+
+<div class="grid">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Niagara_Falls_view.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/CN_Tower_Toronto.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Banff_National_Park.jpg">
+</div>
+</section>
+
+<!-- 7 -->
+<section id="nourriture">
+<h2>7. La nourriture</h2>
+<ul>
+<li>Poutine</li>
+<li>Sirop d’érable</li>
+<li>Tourtière</li>
+</ul>
+
+<div class="grid">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Poutine.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Maple_syrup.jpg">
+</div>
+</section>
+
+<!-- 8 -->
+<section id="climat">
+<h2>8. Le climat</h2>
+<p>Le climat du Canada est froid en hiver et chaud en été.</p>
+<p>Dans certaines régions, il y a beaucoup de neige.</p>
+</section>
+
+<footer>
+Projet de recherche sur le Canada 🇨🇦
+</footer>
+
+</body>
+</html>
